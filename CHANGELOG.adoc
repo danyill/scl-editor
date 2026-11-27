@@ -1,3 +1,4 @@
 = CHANGELOG
 
-* Nothing yet
+* 0.5.1: Update the SLD designer plugin to remove the browser XSLT
+  dependency removed in Chrome 158.
